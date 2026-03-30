@@ -28,7 +28,7 @@ src="https://www.facebook.com/tr?id=828631766919902&ev=PageView&noscript=1"/>
 body {
   margin: 0;
   font-family: 'Poppins', sans-serif;
-  background: #0a0a0a;
+  background: linear-gradient(135deg, #000, #0a0a0a);
   color: #fff;
   text-align: center;
 }
@@ -37,64 +37,24 @@ body {
   padding: 20px;
 }
 
-/* Banner */
+/* Image */
 .banner {
   width: 100%;
   max-width: 400px;
   border-radius: 15px;
-  box-shadow: 0 0 20px rgba(0,195,255,0.3);
 }
 
 /* Heading */
 h1 {
   margin-top: 15px;
-  font-size: 28px;
+  font-size: 30px;
 }
 
 .highlight {
   color: #00c3ff;
 }
 
-/* 🔥 TOP BUTTON */
-.top-btn {
-  display: block;
-  margin: 20px auto;
-  padding: 14px;
-  width: 85%;
-  max-width: 320px;
-  border-radius: 12px;
-  border: 1px solid #00c3ff;
-  color: #00c3ff;
-  font-weight: bold;
-  text-decoration: none;
-  box-shadow: 0 0 15px rgba(0,195,255,0.5);
-}
-
-/* Info Box */
-.box {
-  margin-top: 20px;
-  padding: 18px;
-  background: rgba(255,255,255,0.05);
-  border-radius: 12px;
-  max-width: 350px;
-  margin-left: auto;
-  margin-right: auto;
-  text-align: left;
-  box-shadow: 0 0 10px rgba(255,255,255,0.05);
-}
-
-.box p {
-  margin: 10px 0;
-  font-size: 15px;
-}
-
-/* Telegram logo */
-.telegram-logo {
-  width: 65px;
-  margin-top: 25px;
-}
-
-/* 🔥 MAIN BUTTON */
+/* Button */
 .btn {
   display: inline-block;
   margin-top: 20px;
@@ -104,16 +64,32 @@ h1 {
   border-radius: 12px;
   font-weight: bold;
   font-size: 16px;
-  text-decoration: none;
-  box-shadow: 0 0 25px rgba(0,123,255,0.7);
+  box-shadow: 0 0 20px rgba(0,123,255,0.5);
   animation: pulse 1.5s infinite;
+  text-decoration: none;
 }
 
-/* Animation */
 @keyframes pulse {
   0% { transform: scale(1); }
-  50% { transform: scale(1.07); }
+  50% { transform: scale(1.05); }
   100% { transform: scale(1); }
+}
+
+/* Info box */
+.box {
+  margin-top: 20px;
+  padding: 18px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  max-width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.box p {
+  margin: 10px 0;
+  font-size: 14px;
 }
 
 /* Trust */
@@ -123,12 +99,26 @@ h1 {
   color: #bbb;
 }
 
+/* Footer */
 .footer {
-  margin-top: 10px;
+  margin-top: 15px;
   font-size: 12px;
   color: #777;
 }
 </style>
+
+<script>
+// ✅ Button click tracking (PRO)
+function joinNow() {
+  fbq('track', 'Lead');
+  window.location.href = "https://t.me/+QMeos_tx2VgxOTZl";
+}
+
+// Optional redirect delay (safe)
+setTimeout(function(){
+  window.location.href = "https://t.me/+QMeos_tx2VgxOTZl";
+}, 8000);
+</script>
 
 </head>
 
@@ -136,38 +126,31 @@ h1 {
 
 <div class="container">
 
-<!-- Image -->
 <img class="banner" src="https://i.ibb.co/2DdFJgr/IMG-20260330-203150-107.jpg">
 
 <h1>𝐄𝐀𝐑𝐍 𝐖𝐈𝐓𝐇 <span class="highlight">𝐇𝐀𝐂𝐊𝐈𝐈</span></h1>
 
-<!-- 🔥 TOP TELEGRAM BUTTON -->
-<a href="https://t.me/+QMeos_tx2VgxOTZl" class="top-btn" onclick="fbq('track', 'Lead');">
-🚀 JOIN TELEGRAM NOW
-</a>
-
-<!-- Info -->
+<!-- Info Box -->
 <div class="box">
-  <p>🔥 INDIA'S MOST TRUSTED COMMUNITY</p>
-  <p>🔥 ALL LOSS COVER WITH PANEL</p>
-  <p>📊 DAILY NUMBER BETS 100%</p>
-  <p>👥 THOUSANDS OF ACTIVE MEMBERS</p>
-  <p>⚡ FAST SUPPORT & LIVE GUIDANCE</p>
+  <p>📊 Learn smart online earning strategies</p>
+  <p>👥 Join an active learning community</p>
+  <p>⚡ Daily updates & insights</p>
+  <p>🚀 Beginner friendly guidance</p>
 </div>
 
+<!-- Trust -->
 <div class="trust">
-Join thousands of users already growing 🚀 <br>
-Limited access available — act fast ⚡
+Join thousands of learners improving their skills 🚀  
+Limited access available
 </div>
 
-<img class="telegram-logo" src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png">
+<!-- Button -->
+<a class="btn" onclick="joinNow()">🚀 JOIN TELEGRAM NOW</a>
 
-<!-- 🔥 MAIN BUTTON -->
-<a href="https://t.me/+QMeos_tx2VgxOTZl" class="btn" onclick="fbq('track', 'Lead');">
-🚀 JOIN TELEGRAM NOW
-</a>
-
-<p class="footer">Trusted by 1000+ members</p>
+<p class="footer">
+⚠️ Educational purpose only. Results may vary.  
+Redirecting automatically in few seconds...
+</p>
 
 </div>
 
